@@ -26,8 +26,7 @@ LSTM-based sentiment analysis system for classifying user reviews into positive,
 📊 Procurement & Cost Savings Dashboard
 Interactive Power BI dashboard for analyzing procurement performance, supplier performance, purchase orders, and cost savings.
 
-📈 Sales Analytics Dashboard
-Power BI dashboard using DAX to monitor sales performance, revenue, transactions, and product category insights.
+🦷 Dental Patient Analytics Dashboard Interactive Power BI dashboard analyzing patient demographics, dental visits, dentist performance, and treatment patterns through data visualization.
 
 Feel free to connect or collaborate on software development, AI/ML, and Data Analytics projects.
 

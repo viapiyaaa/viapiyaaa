@@ -1,17 +1,16 @@
 # Hi, I'm Evi Afiyatus Solihah 👋
 
-🎓 Computer Engineering graduate from Universitas Pendidikan Indonesia with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
+🎓 Computer Engineering graduate from Universitas Pendidikan Indonesia with a strong interest in Artificial Intelligence, Machine Learning, Computer Vision, and Data Analytics.
 
-I enjoy developing AI-based solutions, from data preparation and model development to evaluation and application deployment. I also have experience working with Generative AI and OpenAI API to build AI-powered applications.
+I enjoy developing AI-based solutions and transforming data into meaningful insights, from data preparation, model development, and evaluation to application deployment and data visualization. I also have experience working with Generative AI and OpenAI API to build AI-powered applications, as well as performing data analysis and developing interactive dashboards.
 
 🧠 Areas of Interest: 
 - Artificial Intelligence & Machine Learning
 - Deep Learning & Computer Vision
-- Natural Language Processing
+- Natural Language Processing (NLP)
 - Generative AI & LLM Applications
-- AI Model Development & Deployment
-- Data Processing & Analytics
-- Web Application Development
+- Data Analytics & Business Intelligence
+- Data Visualization & Dashboard Development
 
 🚀 Featured Projects
 
@@ -24,41 +23,59 @@ CNN-based waste classification system built with TensorFlow and Keras, integrate
 📱 Gojek App Review Sentiment Analysis
 LSTM-based sentiment analysis system for classifying user reviews into positive, neutral, and negative sentiments.
 
-Feel free to connect or collaborate on software development and AI/ML projects.
+📊 Procurement & Cost Savings Dashboard
+Interactive Power BI dashboard for analyzing procurement performance, supplier performance, purchase orders, and cost savings.
+
+📈 Sales Analytics Dashboard
+Power BI dashboard using DAX to monitor sales performance, revenue, transactions, and product category insights.
+
+Feel free to connect or collaborate on software development, AI/ML, and Data Analytics projects.
 
 📫 Email: eviafiyatuss@gmail.com
 
+### 🛠 Tech Stack
 
-### 🛠 &nbsp;Tech Stack
+**Programming Languages & Database**
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Flask](https://img.shields.io/badge/-fLASK-05122A?style=flat&logo=flask)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/-php-05122A?style=flat&logo=php)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)&nbsp;
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)&nbsp;
-![TensorFlow](https://img.shields.io/badge/-tensorflow-05122A?style=flat&logo=tensorflow)&nbsp;
-![Keras](https://img.shields.io/badge/-keras-05122A?style=flat&logo=keras)&nbsp;
-![Pandas](https://img.shields.io/badge/-pandas-05122A?style=flat&logo=pandas)&nbsp;
-![Numpy](https://img.shields.io/badge/-numpy-05122A?style=flat&logo=numpy)&nbsp;
-![Scikit-Learn](https://img.shields.io/badge/-scikit--learn-05122A?style=flat&logo=scikit-learn)&nbsp;
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)&nbsp;
-![Streamlit](https://img.shields.io/badge/-streamlit-05122A?style=flat&logo=streamlit)&nbsp;
-![Matplotlib](https://img.shields.io/badge/-matplotlib-05122A?style=flat&logo=matplotlib)&nbsp;
-![Seaborn](https://img.shields.io/badge/-seaborn-05122A?style=flat&logo=seaborn)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
+![Python](https://img.shields.io/badge/Python-05122A?style=flat&logo=python)&nbsp;
+![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript)&nbsp;
+![PHP](https://img.shields.io/badge/PHP-05122A?style=flat&logo=php)&nbsp;
+![C++](https://img.shields.io/badge/C++-05122A?style=flat&logo=cplusplus)&nbsp;
+![SQL](https://img.shields.io/badge/SQL-05122A?style=flat&logo=postgresql)&nbsp;
+![MySQL](https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql)&nbsp;
+
+**AI & Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
+![Keras](https://img.shields.io/badge/Keras-05122A?style=flat&logo=keras)&nbsp;
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-05122A?style=flat&logo=scikitlearn)&nbsp;
+![OpenCV](https://img.shields.io/badge/OpenCV-05122A?style=flat&logo=opencv)&nbsp;
+
+**Data Analytics & Visualization**
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-05122A?style=flat&logo=microsoftexcel)&nbsp;
+![Power BI](https://img.shields.io/badge/Power%20BI-05122A?style=flat&logo=powerbi)&nbsp;
+![Pandas](https://img.shields.io/badge/Pandas-05122A?style=flat&logo=pandas)&nbsp;
+![NumPy](https://img.shields.io/badge/NumPy-05122A?style=flat&logo=numpy)&nbsp;
+![Matplotlib](https://img.shields.io/badge/Matplotlib-05122A?style=flat&logo=matplotlib)&nbsp;
+![Seaborn](https://img.shields.io/badge/Seaborn-05122A?style=flat&logo=seaborn)&nbsp;
+
+**Web Development**
+
+![Flask](https://img.shields.io/badge/Flask-05122A?style=flat&logo=flask)&nbsp;
+![Streamlit](https://img.shields.io/badge/Streamlit-05122A?style=flat&logo=streamlit)&nbsp;
+![HTML5](https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5)&nbsp;
+![CSS3](https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3)&nbsp;
+![Bootstrap](https://img.shields.io/badge/Bootstrap-05122A?style=flat&logo=bootstrap)&nbsp;
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-05122A?style=flat&logo=git)&nbsp;
+![GitHub](https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github)&nbsp;
+![Google Colab](https://img.shields.io/badge/Google%20Colab-05122A?style=flat&logo=googlecolab)&nbsp;
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-05122A?style=flat&logo=visualstudiocode)&nbsp;
+![Postman](https://img.shields.io/badge/Postman-05122A?style=flat&logo=postman)&nbsp;
+![Figma](https://img.shields.io/badge/Figma-05122A?style=flat&logo=figma)&nbsp;
 
 
 <p align="left">
